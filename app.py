@@ -5,7 +5,7 @@ app = Flask(__name__)
 
 @app.route("/")
 def hola():
-    return "<h1>Hola Mundo desde Docker! (CI/CD)</h1>"
+    return "<h1>Hola Mundo desde Docker! (CI/CD v2)</h1>"
 
 if __name__ == "__main__":
     port = int(os.environ.get("PORT", 5000))
